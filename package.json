@@ -1,0 +1,12 @@
+{
+  "name": "discord-support-bot",
+  "version": "1.0.0",
+  "description": "Professional Discord Auto Support Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.3"
+  }
+}

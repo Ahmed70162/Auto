@@ -1,0 +1,15 @@
+{
+  "token": "MTM5NjUzNjc2MzAxNDcwOTM4MQ.Gia4MT.3k7GAIGyuDYr1dfVhwmrlQPz_ovq0S08p-_g8U",
+  "prefix": "/",
+  "businessName": "TechSolve Solutions",
+  "supportRoleName": "✨ Staff Support",
+  "ticketCategoryName": "🎫 Support Tickets",
+  "faqResponses": {
+    "price": "Our pricing plans vary! Check our #pricing channel or DM us for a custom quote. (Basic: $19/mo, Pro: $49/mo)",
+    "hours": "Our support hours are Mon-Fri, 9:00 AM - 5:00 PM EST. Weekends: 10 AM - 2 PM EST.",
+    "location": "We are based in Austin, Texas, but serve clients globally! 🌎",
+    "help": "Need general help? Just tell us what you need assistance with! Try asking about 'price' or 'hours' first!",
+    "contact": "You can contact us via DM, or use the /ticket command in any channel.",
+    "general": "Welcome! How can we help you today? Try asking about 'price', 'hours', or 'location'!"
+  }
+}
